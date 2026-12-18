@@ -1,0 +1,6 @@
+{
+  "name": "VESTRA",
+  "description": "AI-powered multi-vendor fashion marketplace featuring VESTRA Intelligence hybrid recommendations, editorial storefronts, seller analytics, and platform administration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
